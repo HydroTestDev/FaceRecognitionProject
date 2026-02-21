@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Local data/artifacts
+data/
+models/
+snapshots/
+training_data.yml
+labels.txt
+attendance.csv
+config.json
+
+# OS/editor
+.DS_Store
+Thumbs.db
+*.swp
